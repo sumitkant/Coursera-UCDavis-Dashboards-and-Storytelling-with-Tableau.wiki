@@ -3,13 +3,13 @@
 * [Planning and Pre-production]()
 
 ### Module 2
-* [Key Metrics that align with Stakeholder(s) goals]
-* [Creating Indicators and Decision Triggers]
-* [Quality]
+* [Key Metrics that align with Stakeholder(s) goals]()
+* [Creating Indicators and Decision Triggers]()
+* [Quality]()
 
 ### Module 3
-* [Dashboard]
-* [Dashboard and Storytelling]
+* [Dashboard]()
+* [Dashboard and Storytelling]()
 
 ### Module 4
 * Effective Data Storytelling
