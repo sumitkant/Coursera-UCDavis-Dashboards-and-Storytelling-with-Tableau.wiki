@@ -1,5 +1,5 @@
 ### Module 1
-* [Creating Data Stories]()
+* [Creating Data Stories](https://github.com/sumitkant/Coursera-UCDavis-Dashboards-and-Storytelling-with-Tableau/wiki/M1:-Creating-Data-Stories)
 * [Planning and Pre-production]()
 
 ### Module 2
