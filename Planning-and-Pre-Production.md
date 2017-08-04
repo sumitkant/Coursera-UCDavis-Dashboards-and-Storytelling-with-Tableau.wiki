@@ -79,7 +79,7 @@ A persona is a concise, concrete description of each type of audience member. Th
 A key part of the persona description is a **list of needs and goals**. These help set priorities, and focus the design. Adding some **details**, like the names of a persona's pets, can occasionally be helpful in breathing life and concreteness into a persona, and **make them believable and relatable**. 
 
 ### Interviewing target Audience
-Things to take care
+#### Things to take care
 1. not to ask people leading questions at the outset of the interview. Don't start by showing a visualization or a data story prototype, explaining in a lot of detail, and then asking what's great about it. 
 2. ask the interviewees in a more open ended way about their needs, goals, and pain-points
 3. their level of understanding about the story.
@@ -87,6 +87,9 @@ Things to take care
 > If I ask people what they wanted, they would have said faster horses. - _Henry Ford_
 
 #### Example Questions
-1. What is the persona's knowledge of the subject matter? Familiarity with the data displays in general? 
-2. The context and platform with which they might be viewing data stories?
-3. Their interests, needs, and goals that the story might be potentially serving? 
+1. What is the persona's knowledge of the subject matter? 
+2. Familiarity with the data displays in general? 
+3. The context and platform with which they might be viewing data stories?
+4. Their interests, needs, and goals that the story might be potentially serving? 
+5. how often they may be looking at this data story or who else they may share it with? 
+Now, in a later interview, it might be helpful to show a few design ideas once you've established all the open-ended questions and answers. 
