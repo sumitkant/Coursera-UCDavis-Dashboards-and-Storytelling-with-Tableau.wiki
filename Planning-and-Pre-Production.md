@@ -1,7 +1,8 @@
 # Design Checklist
 ## Good data story choices:
 1. Knowing the who, what, and why will help you to refine and optimize how you are going to tell your data story. For example, will you be presenting a set of static slides, or a paper report, or, perhaps, narrating an interactive dashboard? 
-2. 
+2. What key elements will drive the story
+
 ### 1. WHO, WHAT, WHY and HOW
 * Who the intended audience
 * Who are the stakeholders
