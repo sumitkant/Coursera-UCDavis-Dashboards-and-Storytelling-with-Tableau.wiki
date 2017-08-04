@@ -39,7 +39,7 @@
 #### Effectiveness
 * Is a presentation style effectively conveying the meaning of the data?
 
-## Start with Stakeholders
+## 1. Start with Stakeholders
 We go a broad overview of the who, what, why and how of the story you are setting out to tell. Where do we start? Well, one good place is our stakeholders, who represent the business question in every project. 
 
 ### The stakeholders can help 
@@ -49,3 +49,44 @@ We go a broad overview of the who, what, why and how of the story you are settin
 4. identify and clarify audience characteristics
 
 ### Note your perspective on data
+Your level of domain knowledge about the topic that you are working on will have implications for how you interpret and describe features in the data set. For a novice, a pattern of data may prompt a very different interpretation than that of a highly experienced individual on the subject matter. 
+
+### Items to consider in a Stakeholder interview process
+1. Which elements, details, and results from the data must the story include? 
+2. What is a timeline for creating and presenting the story?  For example, you have two weeks to work on it and five minutes to present it. 
+3. Summary of point and goal of data story. For example, the point of the story is clearly and concisely to show that X intervention is good and should be implemented in the future.
+4. Benchmarks or metrics to measure success
+
+## 2. Audience is Next
+If you truly want your data stories to connect with your intended audience in a meaningful way, it helps to have some sense of who they are. 
+1. Level of understanding of the subject matter
+2. Their reasons for viewing the story
+3. Their context while viewing it
+4. What you intend for them to walk away with (key takeaways)
+5. Level of sophistication with visualization (
+
+### 2.1 Two Approaches to identifying audience
+#### Quantitative
+includes surveys to capture common patterns in potential audiences.
+#### Qualitative
+* includes personas that can help you get a better real-world sense of the people who will be looking at your data story. 
+* can provide a solid, big picture background view
+* can help you see your design from a perspective entirely different from your own
+
+### Persona
+A persona is a concise, concrete description of each type of audience member. They are **highly specific archetypes** **representing a particular user segment** that can **help you prioritize design requirements**. They are not homogeneous constructs of an average user segment.  
+
+A key part of the persona description is a **list of needs and goals**. These help set priorities, and focus the design. Adding some **details**, like the names of a persona's pets, can occasionally be helpful in breathing life and concreteness into a persona, and **make them believable and relatable**. 
+
+### Interviewing target Audience
+Things to take care
+1. not to ask people leading questions at the outset of the interview. Don't start by showing a visualization or a data story prototype, explaining in a lot of detail, and then asking what's great about it. 
+2. ask the interviewees in a more open ended way about their needs, goals, and pain-points
+3. their level of understanding about the story.
+
+> If I ask people what they wanted, they would have said faster horses. - _Henry Ford_
+
+#### Example Questions
+1. What is the persona's knowledge of the subject matter? Familiarity with the data displays in general? 
+2. The context and platform with which they might be viewing data stories?
+3. Their interests, needs, and goals that the story might be potentially serving? 
